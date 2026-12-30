@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Lorenzo Weather</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="app.js"></script>
+</head>
+
+<body>
+    <aside>
+        <h2>LORENZO<span> WEATHER</span></h2>
+        <p>Weather intelligence</p>
+        <nav>Overview</nav><small>Data by Open-Meteo</small>
+    </aside>
+    <main>
+        <header>
+            <div><small>WEATHER / OVERVIEW</small>
+                <h1>Weather dashboard</h1>
+            </div>
+            <form id="search"><input id="city" aria-label="City" placeholder="Search a city"
+                    required><button>Search</button></form>
+        </header>
+        <p id="status" role="status"></p>
+        <div id="matches"></div>
+        <section id="dashboard" hidden>
+            <div class="hero">
+                <div>
+                    <p id="place"></p>
+                    <h2 id="temp"></h2>
+                    <p id="condition"></p>
+                </div>
+                <div id="range"></div>
+            </div>
+            <div id="metrics" class="metrics"></div>
+            <article>
+                <h2>Next 24 hours</h2><svg id="chart" viewBox="0 0 720 220" role="img"
+                    aria-label="Hourly temperature chart"></svg>
+            </article>
+            <article>
+                <h2>Seven-day forecast</h2>
+                <div id="forecast"></div>
+            </article>
+        </section>
+    </main>
+</body>
+
+</html>
